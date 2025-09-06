@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Código da Abundância</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #111;
+      color: #fff;
+      line-height: 1.6;
+    }
+    header {
+      text-align: center;
+      padding: 50px 20px;
+    }
+    header h1 {
+      font-size: 2.8rem;
+      color: #f5d142;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 1.2rem;
+      color: #ddd;
+    }
+    section {
+      max-width: 1000px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+    .mockup {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+    .mockup img {
+      max-width: 300px;
+      border-radius: 10px;
+      box-shadow: 0 0 20px rgba(245,209,66,0.6);
+    }
+    h2 {
+      color: #f5d142;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+      text-align: center;
+    }
+    ul li {
+      margin: 10px 0;
+    }
+    .offer {
+      background: #222;
+      padding: 30px;
+      text-align: center;
+      border-radius: 8px;
+      margin-top: 30px;
+    }
+    .old-price {
+      font-size: 1.2rem;
+      text-decoration: line-through;
+      color: #aaa;
+    }
+    .price {
+      font-size: 2.5rem;
+      font-weight: bold;
+      color: #f5d142;
+      margin: 10px 0;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 18px 40px;
+      background: #f5d142;
+      color: #000;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 8px;
+      font-size: 1.2rem;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #d4b837;
+    }
+    .faq {
+      margin-top: 50px;
+    }
+    .faq h3 {
+      margin: 15px 0 5px;
+      color: #f5d142;
+    }
+    footer {
+      background: #000;
+      text-align: center;
+      padding: 20px;
+      color: #aaa;
+      font-size: 0.9rem;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>CÓDIGO DA ABUNDÂNCIA</h1>
+  <p>Transforme sua vida em apenas 45 dias</p>
+</header>
+
+<section>
+  <div class="mockup">
+    <!-- Troque o link da imagem pelo seu mockup -->
+    <img src="https://i.ibb.co/bbcL2jw/mockup-livro.png" alt="Mockup do produto">
+  </div>
+
+  <h2>Você sente que falta algo?</h2>
+  <p style="text-align:center;">
+    Acorda, trabalha, corre atrás… mas no fundo sente que algo ainda não está certo.  
+    A culpa não é sua. Você só nunca teve acesso ao método certo.
+  </p>
+
+  <h2>O que você vai receber:</h2>
+  <ul>
+    <li>📘 E-book exclusivo</li>
+    <li>🎧 Áudio de reprogramação mental</li>
+    <li>🎥 Mini-curso em vídeo</li>
+    <li>💬 Grupo VIP no WhatsApp</li>
+    <li>✅ Bônus surpresa</li>
+  </ul>
+
+  <div class="offer">
+    <p class="old-price">De R$ 400,00</p>
+    <p class="price">Por apenas R$ 29,00</p>
+    <p>Menos de R$ 1 por dia para transformar os próximos anos da sua vida.</p>
+    <a href="LINK_DO_CHECKOUT_AQUI" class="btn">QUERO COMEÇAR AGORA</a>
+  </div>
+
+  <div class="faq">
+    <h2>Perguntas Frequentes</h2>
+    <h3>Preciso de muito tempo por dia?</h3>
+    <p>Não. Bastam alguns minutos para aplicar o método.</p>
+    <h3>E se eu não conseguir terminar?</h3>
+    <p>Você pode recomeçar quantas vezes quiser.</p>
+    <h3>Funciona para qualquer idade?</h3>
+    <p>Sim. Esse guia serve para todas as fases da vida.</p>
+    <h3>Posso acessar pelo celular?</h3>
+    <p>Sim. Todo o conteúdo funciona no seu celular.</p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 Código da Abundância. Todos os direitos reservados.</p>
+  <p>Contato: seuemail@exemplo.com</p>
+</footer>
+
+</body>
+</html>
